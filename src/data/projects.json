@@ -1,0 +1,69 @@
+[
+  {
+    "title": "Zomato Clone – Real-Time Food Delivery System",
+    "imageSrc": "/assets/projects/DOC.png",
+    "description": "A full-stack food delivery platform inspired by Zomato, built using the MERN stack with a microservice-based backend architecture.The application supports multiple user roles including customers, restaurant owners, and delivery riders, each with dedicated dashboards.Key features include real-time order assignment, live rider",
+    "skills": ["React",  "Node.js", "Express", "Mongodb","AWS","Docker","RabbitMq"],
+  
+    "source": "https://github.com/Arthikhs"
+  },
+  {
+    "title": "Build a Job Portal with Microservices",
+    "imageSrc": "/assets/projects/Joblane.png",
+    "description": "build a fully scalable, microservices-based Job Portal Web App from scratch. The project includes modern real-world features such as a Career Guide (AI-powered), Resume Analyzer, multi-account registration, recruiter workflows, email notifications, and an optional subscription system that highlights ....",
+    "skills": ["React", "Redis", "Node.js", "Express", "Postgresql", "Typesecript", "Material UI", "Mantine UI"],
+   
+    "source": "https://github.com/Arthikhs"
+  },
+  {
+  "title": "Online Food Ordering System",
+  "imageSrc": "/assets/projects/code1.png",
+  "description": "Developed a microservices-based online food ordering system using Spring Boot, implementing RESTful APIs, authentication, and database integration. Followed layered architecture and centralized exception handling to build scalable, secure, and production-ready backend services.",
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices Architecture",
+    "REST APIs",
+    "MySQL / SQL",
+    "JWT Authentication",
+    "Centralized Exception Handling"
+  ],
+  "source": "https://github.com/Arthikhs"
+},
+  {
+  "title": "AI Mock Interview App",
+  "imageSrc": "/assets/projects/cr.png",
+  "description": "The AI Mock Interview App is a web application that helps users practice technical interviews using AI-generated questions and feedback. Users can simulate real interview scenarios, answer questions, and receive AI-based evaluation and suggestions for improvement.",
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6+)",
+    "React.js",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Responsive UI Design",
+    "Axios / Fetch API",
+    "Node.js (Basic)",
+    "REST API Integration",
+    "JSON Data Handling",
+    "Async Programming"
+  ],
+  "source": "https://github.com/Arthikhs/AI-Mock-interview-APP"
+},
+{
+  "title": "AI Career Coach",
+  "imageSrc": "/assets/projects/A.PNG",
+  "description": "An AI-powered career guidance platform that helps users practice mock interviews, generate resumes, and receive personalized career advice using AI.",
+  "skills": [
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "NeonDB",
+    "Prisma",
+    "Clerk Authentication",
+    "Gemini API"
+  ],
+  
+  "source": "https://github.com/Arthikhs/Full-Stack-React-Project-AI-Career-Coach-"
+}
+]

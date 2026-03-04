@@ -1,0 +1,167 @@
+@import "../../vars.css";
+
+.container {
+  @apply px-4 md:px-10 lg:px-[10%] py-16 md:py-24;
+  @apply text-white z-10;
+  @apply scroll-mt-24;
+}
+
+.title {
+  @apply text-3xl md:text-4xl lg:text-5xl font-bold mb-12 md:mb-16;
+  @apply text-white uppercase tracking-wider;
+  @apply text-center lg:text-left;
+  @apply font-outfit;
+  @apply animate-fade-in;
+}
+
+.content {
+  @apply flex flex-col lg:flex-row gap-12 lg:gap-16;
+  @apply items-start;
+}
+
+.skills {
+  @apply w-full lg:w-2/5;
+  @apply flex flex-wrap justify-center lg:justify-start;
+  @apply gap-6 md:gap-8;
+}
+
+.skill {
+  @apply flex flex-col items-center gap-3 md:gap-4;
+  @apply transition-all duration-300;
+  @apply hover:scale-110;
+  @apply animate-fade-in;
+}
+
+.skillImageContainer {
+  @apply bg-gradient-to-br from-secondary to-secondary/80;
+  @apply rounded-full;
+  @apply flex items-center justify-center;
+  @apply w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28;
+  @apply shadow-lg shadow-primary/20;
+  @apply transition-all duration-300;
+  @apply hover:shadow-xl hover:shadow-primary/40;
+  @apply hover:scale-110;
+  @apply border border-primary/20;
+}
+
+.skillImageContainer img {
+  @apply w-12 h-12 md:w-14 md:h-14 lg:w-16 lg:h-16;
+  @apply object-contain;
+  @apply transition-transform duration-300;
+}
+
+.skill:hover .skillImageContainer img {
+  @apply scale-110;
+}
+
+.skill p {
+  @apply text-sm md:text-base lg:text-lg;
+  @apply font-roboto font-medium;
+  @apply text-white/90;
+  @apply text-center;
+}
+
+.history {
+  @apply w-full lg:w-3/5;
+  @apply flex flex-col gap-6 md:gap-8;
+  @apply relative;
+}
+
+.history::before {
+  content: '';
+  @apply absolute left-0 top-0 bottom-0 w-0.5;
+  @apply bg-gradient-to-b from-primary via-secondary to-primary;
+  @apply hidden lg:block;
+  @apply opacity-30;
+}
+
+.historyItem {
+  @apply flex flex-row items-start gap-4 md:gap-6;
+  @apply relative pl-0 lg:pl-8;
+  @apply backdrop-blur-sm bg-secondary/30 border border-primary/20;
+  @apply rounded-2xl p-6 md:p-8;
+  @apply transition-all duration-300 ease-out;
+  @apply hover:bg-secondary/40 hover:border-primary/40;
+  @apply hover:shadow-xl hover:shadow-primary/10;
+  @apply hover:scale-[1.02];
+  @apply animate-slide-up;
+}
+
+.historyItem::before {
+  content: '';
+  @apply absolute -left-2 top-6;
+  @apply w-4 h-4 rounded-full;
+  @apply bg-primary;
+  @apply hidden lg:block;
+  @apply shadow-lg shadow-primary/50;
+}
+
+.historyItem:nth-child(1) {
+  animation-delay: 0.1s;
+  animation-fill-mode: both;
+}
+
+.historyItem:nth-child(2) {
+  animation-delay: 0.2s;
+  animation-fill-mode: both;
+}
+
+.historyItem:nth-child(3) {
+  animation-delay: 0.3s;
+  animation-fill-mode: both;
+}
+
+.historyItemDetails {
+  @apply flex-1;
+  @apply font-roboto;
+}
+
+.historyItemDetails h3 {
+  @apply text-lg md:text-xl lg:text-2xl font-semibold mb-2;
+  @apply text-white;
+  @apply font-outfit;
+}
+
+.historyItemDetails p {
+  @apply text-sm md:text-base text-white/70 mb-4;
+  @apply font-roboto;
+}
+
+.historyItemDetails ul {
+  @apply mt-2 space-y-2;
+  @apply list-none;
+}
+
+.historyItemDetails ul li {
+  @apply text-sm md:text-base text-white/80;
+  @apply relative pl-6;
+  @apply before:content-['▹'] before:absolute before:left-0;
+  @apply before:text-primary before:font-bold;
+  @apply leading-relaxed;
+}
+
+@media screen and (max-width: 1024px) {
+  .content {
+    @apply flex-col;
+  }
+
+  .skills {
+    @apply w-full;
+  }
+
+  .history {
+    @apply w-full;
+  }
+
+  .history::before {
+    @apply hidden;
+  }
+
+  .historyItem::before {
+    @apply hidden;
+  }
+
+  .historyItem {
+    @apply pl-6;
+  }
+}

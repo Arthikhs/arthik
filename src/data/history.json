@@ -1,0 +1,29 @@
+[
+  {
+    "role": "Java Full-Stack Developer",
+    "organisation": "Tap Academy",
+    "startDate": "present",
+    "endDate": "    ",
+    "experiences": ["Campus-selected Java Full-Stack Developer Trainee with hands-on experience in Spring Boot, REST APIs, and SQL backend systems", "Delivered features, fixed critical bugs, and optimized performance to ensure scalability and stability"],
+    "imageSrc": "/assets/history/google.png"
+  },
+  {
+    "role": "Web Developer",
+    "organisation": "Edunet",
+    "startDate": "Nov, 2024",
+    "endDate": "Feb, 2024",
+    "experiences": ["Built Project using MERN stack", "Designed the control panel"],
+    "imageSrc": "/assets/history/microsoft.png"
+  },
+  {
+    "role": "Web Development Intern",
+    "organisation": "Varcons Technologies Pvt Ltd",
+    "startDate": "May, 2024",
+    "endDate": "July, 2024",
+    "experiences": [
+      "Worked on component library",
+      "Helped create UI components"
+    ],
+    "imageSrc": "/assets/history/netflix.png"
+  }
+]

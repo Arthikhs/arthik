@@ -1,0 +1,85 @@
+@import "../../vars.css";
+
+.container {
+  @apply flex flex-col;
+  @apply rounded-2xl;
+  @apply backdrop-blur-sm bg-gradient-to-br from-primary/20 via-secondary/30 to-dark/40;
+  @apply border border-primary/20;
+  @apply p-6 md:p-8;
+  @apply max-w-sm w-full;
+  @apply transition-all duration-300 ease-out;
+  @apply hover:scale-[1.03] hover:shadow-2xl hover:shadow-primary/20;
+  @apply hover:border-primary/40 hover:bg-gradient-to-br hover:from-primary/30 hover:via-secondary/40 hover:to-dark/50;
+  @apply animate-fade-in;
+}
+
+.image {
+  @apply mb-6 rounded-xl;
+  @apply w-full h-48 object-cover;
+  @apply shadow-lg;
+  @apply transition-transform duration-300;
+  @apply group-hover:scale-105;
+}
+
+.title {
+  @apply text-xl md:text-2xl font-bold mb-3;
+  @apply text-white;
+  @apply font-outfit;
+}
+
+.description {
+  @apply mt-2 mb-4;
+  @apply text-sm md:text-base;
+  @apply font-roboto font-normal;
+  @apply text-white/80;
+  @apply leading-relaxed;
+  @apply flex-1;
+}
+
+.skills {
+  @apply w-full mt-4;
+  @apply flex flex-row flex-wrap;
+  @apply gap-2;
+  @apply list-none;
+}
+
+.skill {
+  @apply text-xs md:text-sm;
+  @apply font-roboto font-medium;
+  @apply rounded-full;
+  @apply bg-dark/60 backdrop-blur-sm;
+  @apply border border-primary/30;
+  @apply px-3 py-1.5;
+  @apply text-white/90;
+  @apply transition-all duration-300;
+  @apply hover:bg-primary/20 hover:border-primary/50;
+}
+
+.links {
+  @apply w-full mt-6;
+  @apply flex justify-center gap-4;
+}
+
+.link {
+  @apply no-underline text-white;
+  @apply text-sm md:text-base;
+  @apply font-outfit font-semibold;
+  @apply rounded-full;
+  @apply bg-primary;
+  @apply px-5 py-2.5;
+  @apply transition-all duration-300;
+  @apply hover:scale-110 hover:shadow-lg hover:shadow-primary/50;
+  @apply active:scale-95;
+  @apply flex-1 text-center;
+  @apply min-w-[100px];
+}
+
+.link:last-child {
+  @apply bg-transparent border-2 border-primary;
+  @apply hover:bg-primary/10;
+}
+
+.links:has(:only-child) .link {
+  @apply flex-none;
+  @apply max-w-[200px];
+}

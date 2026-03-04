@@ -1,0 +1,39 @@
+@import "./vars.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    background-color: var(--color-bg);
+    color: white;
+    font-family: "Outfit", Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  /* Scroll-triggered animations */
+  .scroll-animate {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+  
+  .scroll-animate.visible {
+    @apply opacity-100 translate-y-0;
+  }
+  
+  /* Smooth fade-in for sections */
+  section {
+    @apply transition-opacity duration-500;
+  }
+}

@@ -1,0 +1,102 @@
+@import "../../vars.css";
+
+.container {
+  @apply relative flex flex-col lg:flex-row items-center justify-between;
+  @apply min-h-screen px-4 md:px-10 lg:px-[10%] pt-32 md:pt-40 pb-16;
+  @apply z-10 gap-8 lg:gap-12;
+}
+
+.content {
+  @apply flex flex-col items-start lg:items-start text-center lg:text-left;
+  @apply z-10 max-w-2xl;
+  @apply animate-fade-in;
+}
+
+.title {
+  @apply text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black mb-6 md:mb-8;
+  @apply font-roboto;
+  @apply bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent;
+  @apply leading-tight;
+  @apply animate-slide-up;
+}
+
+.description {
+  @apply text-lg md:text-xl lg:text-2xl font-roboto mb-8 md:mb-12;
+  @apply text-white/90 leading-relaxed;
+  @apply max-w-xl;
+  @apply animate-slide-up;
+  animation-delay: 0.1s;
+  animation-fill-mode: both;
+}
+
+.buttonGroup {
+  @apply flex flex-col sm:flex-row items-center gap-4 md:gap-6;
+  @apply w-full sm:w-auto;
+  @apply animate-slide-up;
+  animation-delay: 0.2s;
+  animation-fill-mode: both;
+}
+
+.contactBtn {
+  @apply no-underline bg-primary text-white;
+  @apply rounded-full text-base md:text-lg lg:text-xl font-semibold;
+  @apply px-6 md:px-8 lg:px-10 py-3 md:py-4;
+  @apply shadow-lg shadow-primary/30;
+  @apply transition-all duration-300 ease-out;
+  @apply hover:scale-105 hover:shadow-xl hover:shadow-primary/40;
+  @apply active:scale-95;
+  @apply font-outfit;
+}
+
+.resumeBtn {
+  @apply no-underline bg-transparent text-white border-2 border-primary;
+  @apply rounded-full text-base md:text-lg lg:text-xl font-semibold;
+  @apply px-6 md:px-8 lg:px-10 py-3 md:py-4;
+  @apply transition-all duration-300 ease-out;
+  @apply hover:scale-105 hover:bg-primary/10 hover:border-primary/80;
+  @apply active:scale-95;
+  @apply font-outfit;
+}
+
+.heroImg {
+  @apply w-full sm:w-3/4 md:w-2/3 lg:w-1/2 xl:w-2/5;
+  @apply max-w-md lg:max-w-lg xl:max-w-xl;
+  @apply h-auto z-10;
+  @apply animate-float;
+  @apply drop-shadow-2xl;
+}
+
+.topBlur {
+  @apply absolute w-[50vw] h-[50vw] min-w-[350px] min-h-[350px];
+  @apply -top-32 -left-[10vw];
+  @apply rounded-full bg-secondary/40;
+  @apply blur-[100px] z-0;
+  @apply animate-pulse;
+}
+
+.bottomBlur {
+  @apply absolute w-[70vw] h-[50vw] min-w-[350px] min-h-[250px];
+  @apply top-60 -right-[25vw];
+  @apply rounded-full bg-secondary/40;
+  @apply blur-[100px] z-0;
+  @apply animate-pulse;
+  animation-delay: 1s;
+}
+
+@media screen and (max-width: 1024px) {
+  .container {
+    @apply flex-col-reverse pt-32;
+  }
+
+  .content {
+    @apply items-center text-center;
+  }
+
+  .title {
+    @apply text-center;
+  }
+
+  .description {
+    @apply text-center;
+  }
+}

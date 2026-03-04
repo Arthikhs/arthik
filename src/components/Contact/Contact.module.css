@@ -1,0 +1,92 @@
+@import "../../vars.css";
+
+.container {
+  @apply text-white mt-16 md:mt-24;
+  @apply bg-gradient-to-br from-secondary/40 via-secondary/30 to-dark/40;
+  @apply backdrop-blur-sm border-t border-primary/20;
+  @apply flex flex-col lg:flex-row;
+  @apply justify-between items-center lg:items-start;
+  @apply w-full px-4 md:px-10 lg:px-[10%];
+  @apply py-12 md:py-16 lg:py-20;
+  @apply gap-8 lg:gap-16;
+  @apply scroll-mt-24;
+}
+
+.text {
+  @apply flex flex-col items-center lg:items-start;
+  @apply text-center lg:text-left;
+  @apply animate-fade-in;
+}
+
+.text h2 {
+  @apply text-4xl md:text-5xl lg:text-6xl xl:text-7xl;
+  @apply font-bold mb-4;
+  @apply tracking-tight;
+  @apply bg-gradient-to-r from-white via-white to-white/70 bg-clip-text text-transparent;
+  @apply font-outfit;
+}
+
+.text p {
+  @apply text-lg md:text-xl lg:text-2xl;
+  @apply font-normal;
+  @apply text-white/80;
+  @apply font-roboto;
+}
+
+.links {
+  @apply flex flex-col;
+  @apply items-center lg:items-start;
+  @apply list-none;
+  @apply gap-4 md:gap-6;
+  @apply w-full lg:w-auto;
+  @apply animate-slide-up;
+  animation-delay: 0.2s;
+  animation-fill-mode: both;
+}
+
+.link {
+  @apply flex items-center;
+  @apply gap-4 md:gap-6;
+  @apply w-full lg:w-auto;
+  @apply p-4 md:p-5;
+  @apply rounded-xl;
+  @apply backdrop-blur-sm bg-secondary/20 border border-primary/20;
+  @apply transition-all duration-300;
+  @apply hover:bg-secondary/30 hover:border-primary/40;
+  @apply hover:scale-105 hover:shadow-lg hover:shadow-primary/10;
+}
+
+.link img {
+  @apply w-6 h-6 md:w-8 md:h-8;
+  @apply transition-transform duration-300;
+  @apply group-hover:scale-110;
+  @apply opacity-90;
+}
+
+.link a {
+  @apply text-white no-underline;
+  @apply text-base md:text-lg lg:text-xl;
+  @apply font-medium;
+  @apply font-roboto;
+  @apply transition-colors duration-300;
+  @apply hover:text-primary;
+}
+
+@media screen and (max-width: 1024px) {
+  .container {
+    @apply flex-col;
+    @apply gap-8;
+  }
+
+  .text {
+    @apply items-center;
+  }
+
+  .links {
+    @apply items-center w-full;
+  }
+
+  .link {
+    @apply w-full justify-center;
+  }
+}

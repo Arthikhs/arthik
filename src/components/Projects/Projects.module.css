@@ -1,0 +1,23 @@
+@import "../../vars.css";
+
+.container {
+  @apply px-4 md:px-10 lg:px-[10%] py-16 md:py-24;
+  @apply text-white z-10;
+  @apply scroll-mt-24;
+}
+
+.title {
+  @apply text-3xl md:text-4xl lg:text-5xl font-bold mb-12 md:mb-16;
+  @apply text-white uppercase tracking-wider;
+  @apply text-center lg:text-left;
+  @apply font-outfit;
+  @apply animate-fade-in;
+}
+
+.projects {
+  @apply mt-8 md:mt-12;
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3;
+  @apply gap-6 md:gap-8;
+  @apply w-full;
+  @apply justify-items-center;
+}

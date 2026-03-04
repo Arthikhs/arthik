@@ -1,0 +1,74 @@
+@import "../../vars.css";
+
+.navbar {
+  @apply fixed top-0 left-0 right-0 z-50 px-4 md:px-10 lg:px-[10%] py-6;
+  @apply backdrop-blur-md bg-secondary/20 border-b border-primary/20;
+  @apply transition-all duration-300 ease-in-out;
+}
+
+.title {
+  @apply text-2xl md:text-3xl font-bold text-white no-underline;
+  @apply bg-gradient-to-r from-white to-white/70 bg-clip-text text-transparent;
+  @apply transition-all duration-300 hover:scale-105;
+  @apply font-outfit;
+}
+
+.menuBtn {
+  @apply hidden;
+  @apply w-8 h-8 cursor-pointer transition-transform duration-300;
+  @apply hover:scale-110;
+}
+
+.menu {
+  @apply flex items-center;
+}
+
+.menuItems {
+  @apply flex items-center gap-8 md:gap-10 lg:gap-12 list-none;
+  @apply animate-fade-in;
+}
+
+.menuItems a {
+  @apply text-lg md:text-xl text-white/90 no-underline;
+  @apply relative transition-all duration-300;
+  @apply hover:text-white;
+  @apply font-outfit font-medium;
+}
+
+.menuItems a::after {
+  content: '';
+  @apply absolute bottom-0 left-0 w-0 h-0.5 bg-primary;
+  @apply transition-all duration-300;
+}
+
+.menuItems a:hover::after {
+  @apply w-full;
+}
+
+@media screen and (max-width: 830px) {
+  .navbar {
+    @apply flex-col items-start;
+  }
+
+  .menu {
+    @apply absolute right-4 md:right-10 flex-col items-end gap-3 z-50;
+  }
+
+  .menuBtn {
+    @apply block;
+  }
+
+  .menuItems {
+    @apply hidden flex-col items-center gap-4;
+    @apply rounded-2xl backdrop-blur-xl;
+    @apply bg-gradient-to-br from-secondary/90 to-secondary/70;
+    @apply border border-primary/30;
+    @apply p-6 shadow-2xl;
+    @apply min-w-[200px];
+    @apply animate-slide-up;
+  }
+
+  .menuOpen {
+    @apply flex;
+  }
+}
